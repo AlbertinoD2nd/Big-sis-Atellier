@@ -113,6 +113,69 @@ header {
     cursor: pointer;
 }
 
+/* HOW TO ORDER SECTION */
+.how-to-order {
+    background-color: #f3e8d8;
+    padding: 50px 20px;
+    text-align: center;
+    color: #4b2e20;
+}
+
+.how-to-order h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.order-intro {
+    max-width: 650px;
+    margin: 0 auto 30px;
+    line-height: 1.7;
+}
+
+.order-steps {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.order-step {
+    background: #fffaf3;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.order-step h3 {
+    margin-bottom: 10px;
+}
+
+.order-step p {
+    line-height: 1.6;
+}
+
+.order-contact {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 14px 25px;
+    background: #5b3827;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.order-contact:hover {
+    background: #8b5e3c;
+}
+
+@media (max-width: 600px) {
+    .order-steps {
+        grid-template-columns: 1fr;
+    }
+}
+
+
 
 
 @media (max-width: 768px) {
@@ -358,8 +421,8 @@ header {
 
 .location h2 {
     color: #F5E6D3;
+    font-size: 25px;
 }
-
 
 /* ==========================
    MOBILE HOMEPAGE DESIGN
@@ -387,7 +450,7 @@ header {
     .location h2 {
         font-size: 25px;
     }
-
+}
     /* PRODUCT CATALOGUE */
 
 .products {
@@ -555,7 +618,7 @@ tr:nth-child(even){
     }
 }
 
-}
+
 
 
 
