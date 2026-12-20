@@ -68,3 +68,29 @@ document.addEventListener("DOMContentLoaded", function () {
     console.log("Website navigation JavaScript loaded successfully!");
 
 });
+// PRODUCT SEARCH FUNCTION
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const searchInput = document.getElementById("productSearch");
+    const productCards = document.querySelectorAll(".product-card");
+
+    searchInput.addEventListener("input", function () {
+
+        const searchText = searchInput.value.toLowerCase().trim();
+
+        productCards.forEach(function (card) {
+
+            const productName = card.querySelector("h3").textContent.toLowerCase();
+
+            if (productName.includes(searchText)) {
+                card.style.display = "";
+            } else {
+                card.style.display = "none";
+            }
+
+        });
+
+    });
+
+});
