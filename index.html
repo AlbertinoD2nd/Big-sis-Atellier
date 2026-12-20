@@ -183,10 +183,26 @@
         aria-label="Search products"
     >
 </div>
+<!-- PRODUCT CATEGORY FILTERS -->
+<div class="category-filters">
+
+    <button type="button" class="filter-btn active" data-filter="all">
+        All Products
+    </button>
+
+    <button type="button" class="filter-btn" data-filter="fashion">
+        Fashion
+    </button>
+
+    <button type="button" class="filter-btn" data-filter="accessories">
+        Accessories
+    </button>
+
+</div>
  <div class="product-grid">
 
         <!-- Fashionable Neckpiece -->
-        <div class="product-card">
+        <div class="product-card" data-category="accessories">
             <img src="images/4a2245bc-8a51-4914-8e11-81b424de2da9.JPG"
                  alt="Beautiful fashionable neck pieces">
 
@@ -201,7 +217,7 @@
         </div>
 
         <!-- Classic Facinators-->
-        <div class="product-card">
+        <div class="product-card" data-category="accessories">
             <img src="images/5866f987-27c8-4b33-bfdf-44bede6a7f66.JPG"
                  alt="Classic Facinators">
 
@@ -217,7 +233,7 @@
         </div>
 
         <!-- Fashionable Ready-to-wear dresses -->
-        <div class="product-card">
+        <div class="product-card" data-category="fashion">
             <img src="images/31430a26-787a-4d8a-9749-a9ec393081e2.JPG"
                  alt="Fashionable Ready-to-wear dresses">
 

@@ -765,5 +765,31 @@ tr:nth-child(even){
     border-color: #57351F;
     box-shadow: 0 0 6px rgba(87, 53, 31, 0.25);
 }
+/* PRODUCT CATEGORY FILTERS */
 
+.category-filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 20px auto 30px;
+    padding: 0 10px;
+}
 
+.filter-btn {
+    background-color: #F5E6D3;
+    color: #57351F;
+    border: 1px solid #8B5E3C;
+    padding: 10px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background-color: #57351F;
+    color: white;
+}

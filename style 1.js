@@ -68,26 +68,52 @@ document.addEventListener("DOMContentLoaded", function () {
     console.log("Website navigation JavaScript loaded successfully!");
 
 });
-// PRODUCT SEARCH FUNCTION
+// PRODUCT SEARCH AND CATEGORY FILTERS
 
 document.addEventListener("DOMContentLoaded", function () {
 
     const searchInput = document.getElementById("productSearch");
     const productCards = document.querySelectorAll(".product-card");
+    const filterButtons = document.querySelectorAll(".filter-btn");
 
-    searchInput.addEventListener("input", function () {
+    let selectedCategory = "all";
+
+    function filterProducts() {
 
         const searchText = searchInput.value.toLowerCase().trim();
 
         productCards.forEach(function (card) {
 
             const productName = card.querySelector("h3").textContent.toLowerCase();
+            const productCategory = card.dataset.category;
 
-            if (productName.includes(searchText)) {
-                card.style.display = "";
-            } else {
-                card.style.display = "none";
-            }
+            const matchesSearch = productName.includes(searchText);
+
+            const matchesCategory =
+                selectedCategory === "all" ||
+                productCategory === selectedCategory;
+
+            card.style.display =
+                matchesSearch && matchesCategory ? "" : "none";
+
+        });
+    }
+
+    searchInput.addEventListener("input", filterProducts);
+
+    filterButtons.forEach(function (button) {
+
+        button.addEventListener("click", function () {
+
+            selectedCategory = button.dataset.filter;
+
+            filterButtons.forEach(function (btn) {
+                btn.classList.remove("active");
+            });
+
+            button.classList.add("active");
+
+            filterProducts();
 
         });
 
