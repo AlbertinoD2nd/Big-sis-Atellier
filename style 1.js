@@ -68,19 +68,24 @@ document.addEventListener("DOMContentLoaded", function () {
     console.log("Website navigation JavaScript loaded successfully!");
 
 });
+
 // PRODUCT SEARCH AND CATEGORY FILTERS
 
 document.addEventListener("DOMContentLoaded", function () {
 
     const searchInput = document.getElementById("productSearch");
+    const clearSearchButton = document.getElementById("clearSearch");
     const productCards = document.querySelectorAll(".product-card");
     const filterButtons = document.querySelectorAll(".filter-btn");
+    const noProductsMessage = document.getElementById("noProductsMessage");
 
     let selectedCategory = "all";
 
     function filterProducts() {
 
         const searchText = searchInput.value.toLowerCase().trim();
+
+        let visibleProducts = 0;
 
         productCards.forEach(function (card) {
 
@@ -93,14 +98,38 @@ document.addEventListener("DOMContentLoaded", function () {
                 selectedCategory === "all" ||
                 productCategory === selectedCategory;
 
-            card.style.display =
-                matchesSearch && matchesCategory ? "" : "none";
+            if (matchesSearch && matchesCategory) {
+                card.style.display = "";
+                visibleProducts++;
+            } else {
+                card.style.display = "none";
+            }
 
         });
+
+        noProductsMessage.hidden = visibleProducts > 0;
     }
 
+    // Listen for product searches
     searchInput.addEventListener("input", filterProducts);
+    // Clear search and restore all products
+clearSearchButton.addEventListener("click", function () {
 
+    searchInput.value = "";
+
+    selectedCategory = "all";
+
+    filterButtons.forEach(function (button) {
+        button.classList.remove("active");
+    });
+
+    document.querySelector('[data-filter="all"]').classList.add("active");
+
+    filterProducts();
+
+});
+
+    // Listen for category button clicks
     filterButtons.forEach(function (button) {
 
         button.addEventListener("click", function () {

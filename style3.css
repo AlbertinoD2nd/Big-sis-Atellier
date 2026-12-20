@@ -793,3 +793,45 @@ tr:nth-child(even){
     background-color: #57351F;
     color: white;
 }
+/* NO PRODUCTS FOUND MESSAGE */
+
+#noProductsMessage {
+    text-align: center;
+    padding: 30px 15px;
+    margin: 20px auto;
+    color: #57351F;
+    background-color: #F5E6D3;
+    border-radius: 12px;
+    max-width: 600px;
+}
+
+#noProductsMessage h3 {
+    margin-bottom: 10px;
+    color: #57351F;
+}
+
+#noProductsMessage p {
+    line-height: 1.6;
+}
+
+/* Keep hidden messages invisible */
+#noProductsMessage[hidden] {
+    display: none;
+}
+/* CLEAR SEARCH BUTTON */
+
+#clearSearch {
+    display: block;
+    margin: 12px auto 0;
+    padding: 9px 20px;
+    background-color: #57351F;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#clearSearch:hover {
+    background-color: #8B5E3C;
+}
