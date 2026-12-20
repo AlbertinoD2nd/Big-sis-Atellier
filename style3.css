@@ -718,7 +718,31 @@ tr:nth-child(even){
 .contact-card a:hover {
     background-color: #8B5E3C;
 }
+/* PRODUCT AVAILABILITY LABELS */
 
+.stock-status {
+    display: inline-block;
+    padding: 6px 14px;
+    margin: 8px 0;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.stock-status.available {
+    background-color: #e2f2df;
+    color: #27632a;
+}
+
+.stock-status.limited {
+    background-color: #fff0cf;
+    color: #8a5700;
+}
+
+.stock-status.sold-out {
+    background-color: #f8dddd;
+    color: #a32020;
+}
 
 
 
