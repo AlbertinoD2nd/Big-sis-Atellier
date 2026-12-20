@@ -669,6 +669,55 @@ tr:nth-child(even){
 .review-button:hover {
     background-color: #8B5E3C;
 }
+/* PROFESSIONAL CONTACT DETAILS */
+
+.contact-details {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 10px;
+}
+
+.contact-card {
+    background-color: #F5E6D3;
+    padding: 25px 15px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.contact-card i {
+    font-size: 30px;
+    color: #57351F;
+    margin-bottom: 15px;
+}
+
+.contact-card h3 {
+    color: #57351F;
+    margin-bottom: 10px;
+}
+
+.contact-card p {
+    color: #57351F;
+    line-height: 1.6;
+}
+
+.contact-card a {
+    display: inline-block;
+    margin-top: 10px;
+    background-color: #57351F;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.contact-card a:hover {
+    background-color: #8B5E3C;
+}
 
 
 
