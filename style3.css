@@ -835,3 +835,120 @@ tr:nth-child(even){
 #clearSearch:hover {
     background-color: #8B5E3C;
 }
+
+/* FEATURED PRODUCTS SECTION */
+
+.featured-products {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #F5E6D3;
+}
+
+.featured-products h2 {
+    color: #57351F;
+    margin-bottom: 12px;
+}
+
+.featured-intro {
+    color: #57351F;
+    margin-bottom: 35px;
+}
+
+.featured-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+.featured-card {
+    position: relative;
+    background-color: white;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
+
+    transition: transform 0.4s ease,
+                box-shadow 0.4s ease;
+}
+
+/* PRODUCT CARD HOVER ANIMATION */
+.featured-card:hover {
+    transform: translateY(-12px) scale(1.03);
+
+    box-shadow: 0 15px 30px rgba(87, 53, 31, 0.25);
+}
+.featured-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 8px;
+
+    transition: transform 0.4s ease;
+}
+
+.featured-card:hover img {
+    transform: scale(1.05);
+}
+
+.featured-card h3 {
+    color: #57351F;
+    margin: 15px 0 8px;
+}
+
+.featured-price {
+    color: #8B5E3C;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.featured-badge {
+    position: absolute;
+    top: 25px;
+    left: 25px;
+    background-color: #57351F;
+    color: white;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+.featured-card a,
+.view-all-btn {
+    display: inline-block;
+    background-color: #57351F;
+    color: white;
+    padding: 11px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-top: 10px;
+    font-weight: bold;
+
+    transition: transform 0.3s ease,
+                background-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+/* WHATSAPP BUTTON HOVER ANIMATION */
+
+.featured-card a:hover {
+    background-color: #8B5E3C;
+    transform: translateY(-4px) scale(1.05);
+    box-shadow: 0 6px 15px rgba(87, 53, 31, 0.25);
+}
+
+/* VIEW ALL PRODUCTS BUTTON */
+
+.view-all-btn:hover {
+    background-color: #8B5E3C;
+    transform: translateY(-4px) scale(1.05);
+    box-shadow: 0 6px 15px rgba(87, 53, 31, 0.25);
+}
+.featured-card a:hover,
+.view-all-btn:hover {
+    background-color: #8B5E3C;
+}
+
+.view-all-btn {
+    margin-top: 35px;
+}
